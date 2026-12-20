@@ -1,0 +1,2 @@
+# Bank-Of-Khartoum-
+https://ib.bok-sd.com/mfmbs/bok/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA8yNzUyNTQ2OTI1OTgyNzkAAR9lcOd9BLnHGwj5nrsC30yK7oSPtDII4N1QK6ItV1yxPiYBKhxiMN4Hq983-w_aem_AX7PyWbwJaD8WHUg4gZuNQet
